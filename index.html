@@ -74,8 +74,8 @@
     <div class="mark">刻</div>
     <h1 data-lang="zh">小刻记账 · 隐私政策</h1>
     <h1 data-lang="en">XiaoKe Ledger · Privacy Policy</h1>
-    <div class="meta" data-lang="zh">生效日期：2026 年 12 月 30 日</div>
-    <div class="meta" data-lang="en">Effective date: December 30, 2026</div>
+    <div class="meta" data-lang="zh">生效日期：2026 年 12 月 31 日</div>
+    <div class="meta" data-lang="en">Effective date: December 31, 2026</div>
     <div class="nav">
       <button type="button" class="active" data-switch="zh">简体中文</button>
       <button type="button" data-switch="en">English</button>
@@ -94,12 +94,13 @@
     <h2>二、数据存放在哪里</h2>
     <p><strong>1. 本地存储：</strong>数据以 JSON 文件保存在 iOS 应用沙盒的 Documents 目录中，不上传至开发者服务器。卸载应用会一并删除本机数据且无法恢复，请按需先导出备份。</p>
     <p><strong>2. iCloud 同步（可选）：</strong>只有当你主动开启「iCloud 同步」时，记录才会经 Apple CloudKit 私有数据库（iCloud.com.xiaoke.ledger）存入<strong>你本人 Apple ID 的私有云空间</strong>。数据受 Apple 的加密与访问控制保护，开发者无法读取；我们不使用任何自有服务器或第三方云服务。关闭同步后不再上传新改动，云端已存数据可在 iOS「设置 - Apple ID - iCloud - 管理储存空间」中由你自行删除。</p>
+    <p><strong>3. 资产展示图：</strong>你通过相机或相册为资产拍照、选图抠图时，处理全部在设备端完成，图片默认仅保存在本机应用沙盒的 Application Support/AssetImages 目录中。仅当你主动开启「iCloud 同步」时，展示图才会以 CloudKit 资产（AssetImage 记录）形式存入你本人 Apple ID 的私有数据库（iCloud.com.xiaoke.ledger），占用你自己的 iCloud 储存额度，并在同一 Apple ID 的已授权设备间同步；开发者无法读取这些图片。关闭同步后不再上传新改动，已上传的图片可在 iPhone「设置 - Apple ID - iCloud - 管理储存空间」中删除。</p>
 
     <h2>三、网络与第三方服务</h2>
     <p>核心记账功能完全离线可用。不开同步时 App 不发起任何联网请求；开启同步后，唯一的联网用途是通过 Apple CloudKit 与你自己的 iCloud 私有数据库通信。iCloud 由 Apple 提供，遵循 Apple 的隐私政策。应用不使用 ATT 追踪授权，不共享你的账目数据给任何第三方。</p>
 
     <h2>四、系统隐私清单（Privacy Manifest）</h2>
-    <p>应用包含隐私清单，仅声明一项必需原因 API：<code>UserDefaults</code>（<code>CA92.1</code>，仅访问本应用的用户默认设置，用于记录是否已看过新手引导）。未声明任何数据收集类型或追踪域名。</p>
+    <p>应用包含隐私清单，仅声明一项必需原因 API：<code>UserDefaults</code>（原因码 <code>CA92.1</code> 用于访问本应用的用户默认设置，如是否已看过新手引导；<code>1C8F.1</code> 用于主 App 与桌面小组件通过 App Group 读取共享设置）。未声明任何数据收集类型或追踪域名。</p>
 
     <h2>五、儿童隐私</h2>
     <p>小刻记账不面向 13 岁以下的儿童，也不会有意收集任何儿童的个人信息。如发现儿童提供了个人信息，请通过下方邮箱联系我们，我们会尽快处理。</p>
@@ -129,12 +130,13 @@
     <h2>2. Where your data is stored</h2>
     <p><strong>Local storage:</strong> Data is stored as a JSON file inside the app's iOS Documents sandbox and is never uploaded to a developer server. Uninstalling the app deletes local data permanently, so export a backup first if needed.</p>
     <p><strong>iCloud Sync (optional):</strong> Only when you turn on "iCloud Sync" are your records stored in <strong>your own Apple ID's private iCloud database</strong> via Apple CloudKit (iCloud.com.xiaoke.ledger). This data is protected by Apple's encryption and access controls and cannot be read by the developer. We operate no servers of our own and use no third-party cloud services. Turning sync off stops new uploads; you can delete existing cloud data in iOS Settings - Apple ID - iCloud - Manage Storage.</p>
+    <p><strong>Asset cutout images:</strong> When you photograph or import an item for the asset cutout feature, all processing happens on device and images stay in your app sandbox (Application Support/AssetImages) by default. Only when you enable iCloud Sync are cutouts uploaded as CloudKit assets (AssetImage records) to your own Apple ID's private database (iCloud.com.xiaoke.ledger), using your own iCloud storage quota and syncing across authorized devices signed in to the same Apple ID. The developer cannot read these images. Turning sync off stops new uploads; uploaded images can be removed in iPhone Settings → Apple ID → iCloud → Manage Account Storage.</p>
 
     <h2>3. Network and third-party services</h2>
     <p>All core bookkeeping features work fully offline. With sync off, the app makes no network requests. With sync on, the only network traffic is between the app and your own CloudKit private database provided by Apple, which follows Apple's Privacy Policy. The app does not use ATT tracking permission and never shares your records with third parties.</p>
 
     <h2>4. Privacy Manifest</h2>
-    <p>The app includes a privacy manifest declaring a single required-reason API: <code>UserDefaults</code> (<code>CA92.1</code>, accessing only the app's own user defaults to remember whether onboarding has been shown). No collected data types or tracking domains are declared.</p>
+    <p>The app includes a privacy manifest declaring a single required-reason API: <code>UserDefaults</code> (<code>CA92.1</code> for the app's own defaults such as whether onboarding has been shown; <code>1C8F.1</code> for shared settings between the app and its Home Screen widget via App Group). No collected data types or tracking domains are declared.</p>
 
     <h2>5. Children's privacy</h2>
     <p>XiaoKe Ledger is not directed to children under 13 and does not knowingly collect children's personal information. If you believe a child has provided personal information, please contact us at the email below.</p>
