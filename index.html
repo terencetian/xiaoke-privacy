@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · 小刻记账 / Privacy Policy</title>
+<style>
+  :root {
+    --ink: #2b2118;
+    --sub: #7a6a5a;
+    --accent: #e07a3f;
+    --accent-deep: #c25e26;
+    --paper: #ffffff;
+    --bg: #fbf7f2;
+    --line: #efe3d6;
+    --soft: #fff3e8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
+  header { padding: 56px 0 32px; }
+  .mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 54px; height: 54px; border-radius: 16px;
+    background: linear-gradient(145deg, #f4a261, #d96b2b);
+    color: #fff; font-size: 26px; font-weight: 600; margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(217,107,43,.22);
+  }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .meta { color: var(--sub); font-size: 14px; }
+  .nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; align-items: center; }
+  .nav button, .nav a {
+    font: inherit; font-size: 13px; font-weight: 600;
+    padding: 6px 16px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--paper); color: var(--sub);
+    text-decoration: none; transition: background .15s, color .15s, border-color .15s;
+  }
+  .nav button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .card {
+    background: var(--paper); border-radius: 18px; padding: 28px 30px;
+    box-shadow: 0 1px 3px rgba(43,33,24,.04), 0 8px 24px rgba(43,33,24,.04);
+  }
+  h2 { font-size: 19px; margin: 34px 0 12px; padding-top: 8px; }
+  h2:first-child { margin-top: 0; }
+  p { margin: 0 0 14px; font-size: 15.5px; }
+  ul { margin: 0 0 14px; padding-left: 22px; font-size: 15.5px; }
+  li { margin-bottom: 6px; }
+  .callout {
+    background: var(--soft); border-left: 4px solid var(--accent);
+    border-radius: 10px; padding: 16px 18px; margin: 20px 0; font-size: 15.5px;
+  }
+  a { color: var(--accent-deep); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { text-align: center; color: var(--sub); font-size: 13px; margin-top: 34px; }
+  [data-lang] { display: none; }
+  [data-lang].shown { display: block; }
+  @media (max-width: 520px) {
+    header { padding: 36px 0 24px; }
+    h1 { font-size: 25px; }
+    .card { padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">刻</div>
+    <h1 data-lang="zh">小刻记账 · 隐私政策</h1>
+    <h1 data-lang="en">XiaoKe Ledger · Privacy Policy</h1>
+    <div class="meta" data-lang="zh">生效日期：2026 年 12 月 30 日</div>
+    <div class="meta" data-lang="en">Effective date: December 30, 2026</div>
+    <div class="nav">
+      <button type="button" class="active" data-switch="zh">简体中文</button>
+      <button type="button" data-switch="en">English</button>
+      <a href="support.html" data-lang="zh">支持与帮助</a>
+      <a href="terms.html" data-lang="zh">使用条款</a>
+      <a href="support.html" data-lang="en">Support</a>
+      <a href="terms.html" data-lang="en">Terms</a>
+    </div>
+  </header>
+
+  <div class="card" data-lang="zh">
+    <h2>一、我们收集哪些信息</h2>
+    <p><strong>不收集任何个人身份信息。</strong>小刻记账不要求注册账号，不需要你提供姓名、手机号、邮箱、身份证号、住址、银行卡号等信息，也不采集通讯录、照片、位置或设备标识用于用户画像。</p>
+    <p>你录入的账目、分类、预算与资产信息，仅用于本机展示与统计，或在你主动开启 iCloud 同步后用于跨设备同步。应用不包含广告、数据分析、用户行为追踪或第三方 SDK，不会在后台向开发者的服务器发送你的数据。</p>
+
+    <h2>二、数据存放在哪里</h2>
+    <p><strong>1. 本地存储：</strong>数据以 JSON 文件保存在 iOS 应用沙盒的 Documents 目录中，不上传至开发者服务器。卸载应用会一并删除本机数据且无法恢复，请按需先导出备份。</p>
+    <p><strong>2. iCloud 同步（可选）：</strong>只有当你主动开启「iCloud 同步」时，记录才会经 Apple CloudKit 私有数据库（iCloud.com.xiaoke.ledger）存入<strong>你本人 Apple ID 的私有云空间</strong>。数据受 Apple 的加密与访问控制保护，开发者无法读取；我们不使用任何自有服务器或第三方云服务。关闭同步后不再上传新改动，云端已存数据可在 iOS「设置 - Apple ID - iCloud - 管理储存空间」中由你自行删除。</p>
+
+    <h2>三、网络与第三方服务</h2>
+    <p>核心记账功能完全离线可用。不开同步时 App 不发起任何联网请求；开启同步后，唯一的联网用途是通过 Apple CloudKit 与你自己的 iCloud 私有数据库通信。iCloud 由 Apple 提供，遵循 Apple 的隐私政策。应用不使用 ATT 追踪授权，不共享你的账目数据给任何第三方。</p>
+
+    <h2>四、系统隐私清单（Privacy Manifest）</h2>
+    <p>应用包含隐私清单，仅声明一项必需原因 API：<code>UserDefaults</code>（<code>CA92.1</code>，仅访问本应用的用户默认设置，用于记录是否已看过新手引导）。未声明任何数据收集类型或追踪域名。</p>
+
+    <h2>五、儿童隐私</h2>
+    <p>小刻记账不面向 13 岁以下的儿童，也不会有意收集任何儿童的个人信息。如发现儿童提供了个人信息，请通过下方邮箱联系我们，我们会尽快处理。</p>
+
+    <h2>六、数据的访问、导出与删除</h2>
+    <ul>
+      <li>随时在「我的 - 导出账目明细 / 导出资产清单」导出 CSV 文件；</li>
+      <li>逐条编辑或删除账目、资产、账本与分类；删除操作在开启 iCloud 同步后会同步到同一 Apple ID 的其他设备；</li>
+      <li>卸载应用删除本机全部数据；如需清除云端同步数据，可在应用内删除全部记录，或在系统 iCloud 储存空间管理中删除本应用数据。</li>
+    </ul>
+    <p>我们没有能力访问、查看、导出或恢复你设备与私人 iCloud 中的账目数据。</p>
+
+    <h2>七、政策更新</h2>
+    <p>若未来应用功能变化并涉及数据处理方式调整，我们将更新本页面并在应用内同步修订，更新后的政策自页面标注的生效日期起适用。</p>
+
+    <h2>八、联系我们</h2>
+    <p>关于隐私的任何疑问、意见或投诉，请通过官方支持邮箱联系：</p>
+    <div class="callout"><a href="mailto:xiaokelife@gmail.com">xiaokelife@gmail.com</a></div>
+    <p>也可前往 <a href="support.html">支持与帮助</a> 查看常见问题，或通过 <a href="https://github.com/terencetian" target="_blank" rel="noopener">github.com/terencetian</a> 的公开 Issue 反馈。</p>
+  </div>
+
+  <div class="card" data-lang="en">
+    <h2>1. What information we collect</h2>
+    <p><strong>No personal identity information.</strong> XiaoKe Ledger requires no account and never asks for your name, phone number, email address, ID number, home address, or bank details. It does not collect your contacts, photos, location, or device identifiers for profiling.</p>
+    <p>Transactions, categories, budgets, and assets you enter are used only for local display and statistics, or for cross-device syncing when you actively enable iCloud Sync. The app contains no advertising, analytics, user-behavior tracking, or third-party SDKs, and never sends your data to a developer server in the background.</p>
+
+    <h2>2. Where your data is stored</h2>
+    <p><strong>Local storage:</strong> Data is stored as a JSON file inside the app's iOS Documents sandbox and is never uploaded to a developer server. Uninstalling the app deletes local data permanently, so export a backup first if needed.</p>
+    <p><strong>iCloud Sync (optional):</strong> Only when you turn on "iCloud Sync" are your records stored in <strong>your own Apple ID's private iCloud database</strong> via Apple CloudKit (iCloud.com.xiaoke.ledger). This data is protected by Apple's encryption and access controls and cannot be read by the developer. We operate no servers of our own and use no third-party cloud services. Turning sync off stops new uploads; you can delete existing cloud data in iOS Settings - Apple ID - iCloud - Manage Storage.</p>
+
+    <h2>3. Network and third-party services</h2>
+    <p>All core bookkeeping features work fully offline. With sync off, the app makes no network requests. With sync on, the only network traffic is between the app and your own CloudKit private database provided by Apple, which follows Apple's Privacy Policy. The app does not use ATT tracking permission and never shares your records with third parties.</p>
+
+    <h2>4. Privacy Manifest</h2>
+    <p>The app includes a privacy manifest declaring a single required-reason API: <code>UserDefaults</code> (<code>CA92.1</code>, accessing only the app's own user defaults to remember whether onboarding has been shown). No collected data types or tracking domains are declared.</p>
+
+    <h2>5. Children's privacy</h2>
+    <p>XiaoKe Ledger is not directed to children under 13 and does not knowingly collect children's personal information. If you believe a child has provided personal information, please contact us at the email below.</p>
+
+    <h2>6. Access, export, and deletion</h2>
+    <ul>
+      <li>Export CSV backups anytime from "Me - Export Transactions / Export Assets";</li>
+      <li>Edit or delete individual transactions, assets, ledgers, and categories; deletions sync to your other authorized devices when iCloud Sync is on;</li>
+      <li>Uninstalling the app removes all local data; to clear cloud data, delete all records in the app or remove the app's data from iCloud storage management.</li>
+    </ul>
+    <p>We have no ability to access, view, export, or recover your data on your device or in your private iCloud account.</p>
+
+    <h2>7. Updates</h2>
+    <p>If app features change in a way that affects how data is handled, we will update this page and the in-app policy. The updated policy applies from the effective date shown above.</p>
+
+    <h2>8. Contact us</h2>
+    <p>For any privacy questions, feedback, or requests, contact our official support email:</p>
+    <div class="callout"><a href="mailto:xiaokelife@gmail.com">xiaokelife@gmail.com</a></div>
+    <p>See the <a href="support.html">Support page</a> for common questions, or open a public issue at <a href="https://github.com/terencetian" target="_blank" rel="noopener">github.com/terencetian</a>.</p>
+  </div>
+
+  <footer>小刻记账 · 轻量个人记账与资产管理工具</footer>
+</div>
+<script>
+(function () {
+  var buttons = document.querySelectorAll('[data-switch]');
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(function (el) {
+      el.classList.toggle('shown', el.getAttribute('data-lang') === lang);
+    });
+    buttons.forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-switch') === lang);
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-switch')); });
+  });
+  setLang('zh');
+})();
+</script>
+</body>
+</html>
